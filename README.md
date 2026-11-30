@@ -75,6 +75,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0204-count-primes](https://github.com/kaku-coder/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/kaku-coder/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kaku-coder/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kaku-coder/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kaku-coder/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0566-reshape-the-matrix](https://github.com/kaku-coder/LeetCode/tree/master/0566-reshape-the-matrix) |
@@ -118,6 +119,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 |  |
 | ------- |
 | [0136-single-number](https://github.com/kaku-coder/LeetCode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/kaku-coder/LeetCode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/kaku-coder/LeetCode/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/kaku-coder/LeetCode/tree/master/0832-flipping-an-image) |
@@ -132,6 +134,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0070-climbing-stairs](https://github.com/kaku-coder/LeetCode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/kaku-coder/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/kaku-coder/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/kaku-coder/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/kaku-coder/LeetCode/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/kaku-coder/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -142,6 +145,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0169-majority-element](https://github.com/kaku-coder/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kaku-coder/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaku-coder/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kaku-coder/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kaku-coder/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/kaku-coder/LeetCode/tree/master/0389-find-the-difference) |
@@ -160,6 +164,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0033-search-in-rotated-sorted-array](https://github.com/kaku-coder/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/kaku-coder/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/kaku-coder/LeetCode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kaku-coder/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kaku-coder/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/kaku-coder/LeetCode/tree/master/0704-binary-search) |
@@ -172,6 +177,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0217-contains-duplicate](https://github.com/kaku-coder/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kaku-coder/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/kaku-coder/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/kaku-coder/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kaku-coder/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kaku-coder/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/kaku-coder/LeetCode/tree/master/0383-ransom-note) |
