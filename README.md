@@ -141,6 +141,7 @@ Welcome to my LeetCode repository! This repository contains my solutions to Leet
 | [0507-perfect-number](https://github.com/kaku-coder/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/kaku-coder/LeetCode/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/kaku-coder/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/kaku-coder/LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Sorting
 |  |
 | ------- |
